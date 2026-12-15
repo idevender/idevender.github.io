@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Devender Singh</title>
-<meta name="description" content="Devender Singh — Honours Computer Science undergraduate at Memorial University of Newfoundland, working on optimization for machine learning: symmetry, implicit bias, and which solutions an optimizer selects.">
+<meta name="description" content="Devender Singh, Honours Computer Science undergraduate at Memorial University of Newfoundland, working on optimization for machine learning: symmetry, implicit bias, and which solutions an optimizer selects.">
 
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Devender Singh">
@@ -177,7 +177,9 @@
     border: 1px solid var(--rule);
     border-radius: 3px;
     width: 170px;
-    height: auto;
+    aspect-ratio: 340 / 210;
+    object-fit: cover;
+    background: #fff;
     transition: border-color .15s ease;
   }
   .pub a.figlink:hover .fig { border-color: var(--link); }
@@ -291,12 +293,12 @@
       supervised my Honours and Mitacs research, carried out in collaboration with
       <a href="https://www.compusult.com/">Compusult Ltd.</a> Earlier I held a Summer Undergraduate
       Research Award (SURA) at Memorial, working on light-field display simulation and rendering.
-      On the industry side I have worked as a software developer at Verlo, an AI startup in
-      St. John's.
+      On the industry side I worked as an AI engineer at Verlo, an AI startup in St. John's,
+      for a 12-month co-op term.
     </p>
     <p>
       I am applying to PhD programs. If my work is close to yours, I would genuinely like to hear
-      from you — <a href="mailto:devenders@mun.ca">devenders@mun.ca</a>.
+      from you at <a href="mailto:devenders@mun.ca">devenders@mun.ca</a>.
     </p>
   </section>
 
@@ -305,6 +307,17 @@
   <section id="news">
     <h2>News</h2>
     <div class="news">
+      <div><span class="date">02/2027:</span>
+        I will present <em>Outlier-Free Language Models by Design</em> as an oral at the
+        AAAI-27 Undergraduate Consortium in Montréal, supported by a consortium scholarship.
+      </div>
+      <div><span class="date">12/2026:</span>
+        Received an Honorable Mention for the 2026-27 CRA Outstanding Undergraduate Researcher Award.
+      </div>
+      <!-- ICLR: after the decision, change this line (and the meta line in Publications). -->
+      <div><span class="date">09/2026:</span>
+        <em>The Loss Does Not See the Basis, but Adam Does</em> is under review at ICLR 2027.
+      </div>
       <div><span class="date">08/2026:</span>
         The preprint from my Mitacs project with
         <a href="https://www.compusult.com/">Compusult Ltd.</a>,
@@ -342,12 +355,40 @@
       </a>
       <div class="body">
         <span class="title">The Loss Does Not See the Basis, but Adam Does</span>
-        <span class="meta">Devender Singh. Preprint, 2026.</span>
+        <!-- ICLR: update after the decision -->
+        <span class="meta">Devender Singh. Under review at ICLR 2027.</span>
         <div class="links">
           <a href="https://arxiv.org/abs/2608.05136">arXiv</a>
           <a href="loss-basis-adam/static/loss-basis-adam.pdf">PDF</a>
           <a href="https://github.com/idevender/loss-basis-adam">Code</a>
           <a href="loss-basis-adam/">Project page</a>
+        </div>
+      </div>
+    </div>
+    <div class="pub">
+      <img class="fig" src="assets/thumb-outliers.png"
+           alt="Activation magnitude by channel and token in a trained transformer: under Adam a few channels spike far above the rest, under symmetric Adam the surface stays flat.">
+      <div class="body">
+        <span class="title">Outlier-Free Language Models by Design: Optimizers That Respect a Hidden
+          Symmetry of the Transformer</span>
+        <span class="meta">Devender Singh. Extended abstract, AAAI-27 Undergraduate Consortium,
+          Montréal, 2027. To appear.
+          <strong>Oral presentation and poster.</strong></span>
+      </div>
+    </div>
+    <div class="pub">
+      <a class="figlink" href="https://arxiv.org/abs/2604.06652">
+        <img class="fig" src="assets/thumb-flowadam.png"
+             alt="Accuracy against training steps for Adam, hard injection, and FlowAdam; FlowAdam rises smoothly while hard injection oscillates.">
+      </a>
+      <div class="body">
+        <span class="title">FlowAdam: Implicit Regularization via Geometry-Aware Soft Momentum Injection</span>
+        <span class="meta">Devender Singh, Tarun Sheel.
+          In <em>Proceedings of IJCNN 2026</em> (IEEE WCCI, Maastricht).
+          <strong>Oral presentation, main track.</strong></span>
+        <div class="links">
+          <a href="https://arxiv.org/abs/2604.06652">arXiv</a>
+          <a href="https://github.com/idevender/flowadam">Code</a>
         </div>
       </div>
     </div>
@@ -368,18 +409,12 @@
       </div>
     </div>
     <div class="pub">
-      <a class="figlink" href="https://arxiv.org/abs/2604.06652">
-        <img class="fig" src="assets/thumb-flowadam.png"
-             alt="Accuracy against training steps for Adam, hard injection, and FlowAdam; FlowAdam rises smoothly while hard injection oscillates.">
-      </a>
+      <img class="fig" src="assets/thumb-lightfield.png"
+           alt="Simulated view of a city building rendered for a light-field display.">
       <div class="body">
-        <span class="title">FlowAdam: Implicit Regularization via Geometry-Aware Soft Momentum Injection</span>
-        <span class="meta">Devender Singh, Tarun Sheel.
-          In <em>Proceedings of IJCNN 2026</em> (IEEE WCCI).
-          <strong>Oral presentation, main track.</strong></span>
-        <div class="links">
-          <a href="https://arxiv.org/abs/2604.06652">arXiv</a>
-        </div>
+        <span class="title">Improved Simulated Viewing of Holographic Imagery</span>
+        <span class="meta">Nicholas Wells, Devender Singh, Haoran Wang, Matthew Hamilton,
+          Oscar Meruvia-Pastor, Amilcar Soares. 32nd IEEE NECEC, 2023. Non-archival.</span>
       </div>
     </div>
   </section>
@@ -388,7 +423,7 @@
 
   <section id="vita">
     <h2>CV</h2>
-    <p><a href="assets/cv.pdf">Curriculum vitae</a> (PDF, one page, updated August 2026).</p>
+    <p><a href="assets/cv.pdf">Curriculum vitae</a> (PDF, one page, updated December 2026).</p>
   </section>
 
   <footer>
